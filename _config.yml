@@ -1,0 +1,10 @@
+title: Xavier Leprêtre
+description: Senior software engineer, specialised in blockchain.
+theme: minima
+url: "https://xavierlepretre.github.io"
+github_username: xavierlepretre
+linkedin_username: xavierlepretre
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
